@@ -1,6 +1,7 @@
 [
   "program1.c",
   "program10.c",
+  "program100.c",
   "program11.c",
   "program12.c",
   "program13.c",
@@ -92,5 +93,6 @@
   "program95.c",
   "program96.c",
   "program97.c",
-  "program98.c"
+  "program98.c",
+  "program99.c"
 ]
